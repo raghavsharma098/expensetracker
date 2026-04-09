@@ -1,0 +1,14 @@
+{
+    "Personal_Finance_Dataset.csv": {
+        "error": "[Errno 2] No such file or directory: 'c:\\\\Users\\\\Palak\\\\Desktop\\\\projectml\\\\dataset\\\\Personal_Finance_Dataset.csv'"
+    },
+    "personal finance data.xlsx": {
+        "error": "[Errno 2] No such file or directory: 'c:\\\\Users\\\\Palak\\\\Desktop\\\\projectml\\\\dataset\\\\personal finance data.xlsx'"
+    },
+    "personal_transactions.csv": {
+        "error": "[Errno 2] No such file or directory: 'c:\\\\Users\\\\Palak\\\\Desktop\\\\projectml\\\\dataset\\\\personal_transactions.csv'"
+    },
+    "personal_transactions_dashboard_ready (2).xlsx": {
+        "error": "[Errno 2] No such file or directory: 'c:\\\\Users\\\\Palak\\\\Desktop\\\\projectml\\\\dataset\\\\personal_transactions_dashboard_ready (2).xlsx'"
+    }
+}

@@ -1,0 +1,98 @@
+{
+    "Personal_Finance_Dataset.csv": {
+        "columns": [
+            "Date",
+            "Transaction Description",
+            "Category",
+            "Amount",
+            "Type"
+        ],
+        "shape": [
+            1500,
+            5
+        ],
+        "sample": [
+            {
+                "Date": "2020-01-02",
+                "Transaction Description": "Score each.",
+                "Category": "Food & Drink",
+                "Amount": 1485.69,
+                "Type": "Expense"
+            }
+        ]
+    },
+    "personal finance data.xlsx": {
+        "columns": [
+            "Date / Time",
+            "Mode",
+            "Category",
+            "Sub category",
+            "Income/Expense",
+            "Debit/Credit"
+        ],
+        "shape": [
+            225,
+            6
+        ],
+        "sample": [
+            {
+                "Date / Time": "2021-01-01T21:45:00",
+                "Mode": "CUB - online payment",
+                "Category": "Allowance",
+                "Sub category": "From dad",
+                "Income/Expense": "Income",
+                "Debit/Credit": 8000.0
+            }
+        ]
+    },
+    "personal_transactions.csv": {
+        "columns": [
+            "Date",
+            "Description",
+            "Amount",
+            "Transaction Type",
+            "Category",
+            "Account Name"
+        ],
+        "shape": [
+            806,
+            6
+        ],
+        "sample": [
+            {
+                "Date": "01/01/2018",
+                "Description": "Amazon",
+                "Amount": 11.11,
+                "Transaction Type": "debit",
+                "Category": "Shopping",
+                "Account Name": "Platinum Card"
+            }
+        ]
+    },
+    "personal_transactions_dashboard_ready (2).xlsx": {
+        "columns": [
+            "Date",
+            "Description",
+            "Amount",
+            "Transaction Type",
+            "Category",
+            "Account Name",
+            "Month"
+        ],
+        "shape": [
+            806,
+            7
+        ],
+        "sample": [
+            {
+                "Date": "2018-01-01T00:00:00",
+                "Description": "Amazon",
+                "Amount": 11.11,
+                "Transaction Type": "debit",
+                "Category": "Shopping",
+                "Account Name": "Platinum Card",
+                "Month": "2018-01"
+            }
+        ]
+    }
+}
