@@ -199,9 +199,13 @@ def main():
     df = load_dataset()
     tfidf, model, le, cat_type = models_tuple
     
-    # Initialize session state for transaction history
+    USER_TX_FILE = 'user_transactions.csv'
+    # Initialize session state for transaction history from persistent storage
     if 'transactions' not in st.session_state:
-        st.session_state.transactions = []
+        if os.path.exists(USER_TX_FILE):
+             st.session_state.transactions = pd.read_csv(USER_TX_FILE).to_dict('records')
+        else:
+             st.session_state.transactions = []
         
     # Concat session-added transactions into main df to make graphs dynamic
     if st.session_state.transactions:
@@ -248,7 +252,9 @@ def main():
                 'Category': selected_category,
                 'Type': trans_type_input
             })
-            st.success("Transaction Added!")
+            pd.DataFrame(st.session_state.transactions).to_csv(USER_TX_FILE, index=False)
+            st.success("Transaction Added and Saved to History!")
+            st.rerun()
         
         st.markdown("---")
         st.markdown(f"**Dataset Size:** `{len(df):,}` rows (Synthetic)")
@@ -289,6 +295,11 @@ def main():
             # Sync back to session state if changed
             if not edited_df.equals(hist_df):
                 st.session_state.transactions = edited_df.to_dict('records')
+                if st.session_state.transactions:
+                    pd.DataFrame(st.session_state.transactions).to_csv('user_transactions.csv', index=False)
+                elif os.path.exists('user_transactions.csv'):
+                    os.remove('user_transactions.csv')
+                st.rerun()
             
             # Quick stats from user transactions
             if not edited_df.empty:

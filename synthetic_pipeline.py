@@ -13,7 +13,7 @@ from sklearn.metrics import accuracy_score, classification_report
 # ──────────────────────────────────────────────
 # 1. GENERATE SYNTHETIC 50K+ DATASET
 # ──────────────────────────────────────────────
-def generate_synthetic_data(num_rows=55000):
+def generate_synthetic_data(num_rows=25000):
     print(f"Generating {num_rows} rows of highly-specific synthetic transactions...")
     
     # Granular categories and their common descriptions
@@ -139,7 +139,7 @@ def train_synthetic_model(df):
 
 def main():
     # Execute full pipeline
-    df = generate_synthetic_data(55000)
+    df = generate_synthetic_data(25000)
     train_synthetic_model(df)
     
 if __name__ == "__main__":
